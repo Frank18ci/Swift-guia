@@ -1,0 +1,22 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:Swift}",
+            "name": "Debug MyCLI",
+            "program": "${workspaceFolder:Swift}/.build/debug/MyCLI",
+            "preLaunchTask": "swift: Build Debug MyCLI"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:Swift}",
+            "name": "Release MyCLI",
+            "program": "${workspaceFolder:Swift}/.build/release/MyCLI",
+            "preLaunchTask": "swift: Build Release MyCLI"
+        }
+    ]
+}
